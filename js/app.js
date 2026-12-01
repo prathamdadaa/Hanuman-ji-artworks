@@ -1,4 +1,5 @@
 const IMAGES = [
+  "img/H (12).jpg",
   "img/H (1).jpg",
   "img/H (2).jpg",
   "img/H (3).jpg",
@@ -7,12 +8,8 @@ const IMAGES = [
   "img/H (6).jpg",
   "img/H (7).jpg",
   "img/H (8).jpg",
-  "img/H (9).jpg",
-  "img/H (10).jpg",
-  "img/H (11).jpg",
-  "img/H (12).jpg"
+  "img/H (9).jpg"
 ];
-
 const galleryGrid = document.getElementById("galleryGrid");
 const lightbox = document.getElementById("lightbox");
 const lbImage = document.getElementById("lbImage");
