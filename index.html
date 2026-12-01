@@ -3,114 +3,19 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="A curated static digital art showcase dedicated to Lord Hanuman — Bhakti, Shakti, and Devotion." />
-  <meta name="theme-color" content="#050505" />
-  <title>HANUMAN — Sacred Art & Devotion Showcase</title>
-
-  
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
-
+  <title>Gallery</title>
   <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
-
-  <div class="ambient-glow" aria-hidden="true"></div>
-
- 
-  <header class="navbar">
-    <div class="container nav-content">
-      <a href="#" class="brand">
-        <span class="brand-accent">॥</span> HANUMAN <span class="brand-accent">॥</span>
-      </a>
-      <nav aria-label="Primary Navigation">
-        <a href="#gallery" class="nav-link">Gallery</a>
-        <a href="#chalisa" class="nav-link">Verse</a>
-      </nav>
-    </div>
-  </header>
-
- 
-  <section class="hero">
-    <div class="container hero-grid">
-      <div class="hero-text">
-        <span class="badge">॥ श्री हनुमते नमः ॥</span>
-        <h1>Strength in Surrender.<br /><span class="text-gradient">Devotion Without Limits.</span></h1>
-        <p>
-          An interactive digital gallery celebrating the many forms of Bajrangbali—from serene meditation in the name of Shri Ram to unstoppable cosmic strength.
-        </p>
-        <div class="hero-actions">
-          <a href="#gallery" class="btn btn-primary">Explore Artwork</a>
-          <button type="button" class="btn btn-glass" id="openFeaturedBtn">View Hero Art</button>
-        </div>
-      </div>
-
-      <div class="hero-media">
-        <div class="hero-card" data-index="0">
-          <img src="img/h12.jpg" alt="Lord Hanuman bold crimson typography artwork" loading="eager" />
-          <div class="hero-card-caption">
-            <span>Featured Edition</span>
-            <strong>Sankat Mochan — Crimson Edition</strong>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
- 
-  <main id="gallery" class="gallery-section">
-    <div class="container">
-      <div class="section-header">
-        <h2>Sacred Visuals</h2>
-        <div class="filter-bar" role="tablist" aria-label="Filter artworks">
-          <button class="filter-btn active" data-filter="all">All (10)</button>
-          <button class="filter-btn" data-filter="bhakti">Bhakti &amp; Ram Naam</button>
-          <button class="filter-btn" data-filter="shakti">Shakti &amp; Cosmos</button>
-          <button class="filter-btn" data-filter="dhyana">Dhyana (Meditation)</button>
-        </div>
-      </div>
-
-     
-      <div class="gallery-grid" id="galleryGrid"></div>
-    </div>
+  <main class="container">
+    <div class="gallery-grid" id="galleryGrid"></div>
   </main>
 
- 
-  <section id="chalisa" class="verse-section">
-    <div class="container">
-      <div class="verse-card">
-        <p class="sanskrit">॥ सब सुख लहै तुम्हारी सरना । तुम रक्षक काहू को डर ना ॥</p>
-        <p class="translation">
-          "All happiness is attained in Your refuge; when You are the protector, what is there to fear?"
-        </p>
-      </div>
-    </div>
-  </section>
-
- 
-  <footer class="footer">
-    <div class="container footer-content">
-      <p>Crafted with Devotion &bull; Static Web Showcase</p>
-      <p class="footer-sub">Hosted on GitHub Pages</p>
-    </div>
-  </footer>
-
-  
-  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true">
-    <button class="lb-close" id="lbClose" aria-label="Close viewer">&times;</button>
-    <button class="lb-nav lb-prev" id="lbPrev" aria-label="Previous image">&#10094;</button>
-
-    <div class="lb-content">
-      <img id="lbImage" src="" alt="" />
-      <div class="lb-info">
-        <h3 id="lbTitle"></h3>
-        <p id="lbDesc"></p>
-        <a id="lbDownload" href="" download class="btn btn-glass btn-sm">Download Wallpaper</a>
-      </div>
-    </div>
-
-    <button class="lb-nav lb-next" id="lbNext" aria-label="Next image">&#10095;</button>
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lb-close" id="lbClose" aria-label="Close">&times;</button>
+    <button class="lb-nav lb-prev" id="lbPrev" aria-label="Previous">&#10094;</button>
+    <img id="lbImage" src="" alt="" />
+    <button class="lb-nav lb-next" id="lbNext" aria-label="Next">&#10095;</button>
   </div>
 
   <script src="js/app.js"></script>
