@@ -1,14 +1,16 @@
 const IMAGES = [
-  "img/h12.jpg",
-  "img/h1.jpg",
-  "img/h2.jpg",
-  "img/h3.jpg",
-  "img/h4.jpg",
-  "img/h5.jpg",
-  "img/h6.jpg",
-  "img/h7.jpg",
-  "img/h8.jpg",
-  "img/h9.jpg"
+  "img/H (1).jpg",
+  "img/H (2).jpg",
+  "img/H (3).jpg",
+  "img/H (4).jpg",
+  "img/H (5).jpg",
+  "img/H (6).jpg",
+  "img/H (7).jpg",
+  "img/H (8).jpg",
+  "img/H (9).jpg",
+  "img/H (10).jpg",
+  "img/H (11).jpg",
+  "img/H (12).jpg"
 ];
 
 const galleryGrid = document.getElementById("galleryGrid");
